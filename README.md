@@ -51,3 +51,25 @@ A dark-themed fintech dashboard project built using HTML and CSS.
 ---
 
 ⭐ *Learning, building, and improving one project at a time.*
+
+---
+
+## Learning Roadmap
+
+My learning journey and future goals:
+
+[View My Learning Roadmap](LEARNING_ROADMAP.md)
+
+## Project Progress
+
+Track my completed coursework and ongoing projects:
+
+[View My Progress Tracker](PROGRESS.md)
+
+## Repository Directory
+
+| Repository | Description |
+|---|---|
+| [Developer Portfolio](https://github.com/Nupur-Shree/Developer-Portfolio) | My personal portfolio and resume |
+| [CSE103 Lab 3](https://github.com/Nupur-Shree/CSE103-lab-LAB3) | Git, GitHub, Linux, and REST API lab work |
+</escape>
