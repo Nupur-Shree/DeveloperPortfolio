@@ -18,8 +18,8 @@
 - [x] Say Hello, World! With Python
 - [x] Python If-Else
 - [x] Arithmetic Operators
-- [x] Python (Basic) skill test attempted
-- Certificate: Pending / unconfirmed
+- [x] Python (Basic) skill test
+- Certificate: Earned
 
 ### LeetCode
 - [x] Two Sum (#1)
