@@ -82,3 +82,40 @@ none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
 none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
 none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
 tmpfs           379M   12K  379M   1% /run/user/1000
+===== ls -la ~ =====
+total 148
+drwxr-xr-x  2 nupur_shree nupur_shree  4096 Nov  5 02:38 -
+drwxr-x--- 12 nupur_shree nupur_shree  4096 Dec  5 21:01 .
+drwxr-xr-x  3 root        root         4096 Oct 22 16:19 ..
+-rw-------  1 nupur_shree nupur_shree 30629 Dec  5 18:07 .bash_history
+-rw-r--r--  1 nupur_shree nupur_shree   220 Oct 22 16:19 .bash_logout
+-rw-r--r--  1 nupur_shree nupur_shree  3771 Oct 22 16:19 .bashrc
+drwxr-x---  4 nupur_shree nupur_shree  4096 Oct 22 16:21 .cache
+drwxr-x---  4 nupur_shree nupur_shree  4096 Nov  5 20:16 .config
+-rw-r--r--  1 nupur_shree nupur_shree    90 Nov 19 07:01 .gitconfig
+drwxr-xr-x  2 nupur_shree nupur_shree  4096 Oct 22 16:21 .landscape
+-rw-------  1 nupur_shree nupur_shree    20 Dec  5 21:01 .lesshst
+drwx------  3 nupur_shree nupur_shree  4096 Oct 23 06:55 .local
+-rw-r--r--  1 nupur_shree nupur_shree     0 Dec  5 14:49 .motd_shown
+-rw-r--r--  1 nupur_shree nupur_shree   807 Oct 22 16:19 .profile
+drwxr-xr-x  8 nupur_shree nupur_shree  4096 Dec  5 20:59 DeveloperPortfolio
+drwxr-xr-x  2 nupur_shree nupur_shree  4096 Dec  5 17:33 DeveloperPortfolio_Backups
+drwxr-xr-x  3 nupur_shree nupur_shree  4096 Nov  5 19:01 Downloads
+drwxr-xr-x  2 nupur_shree nupur_shree  4096 Nov  5 18:45 cse103_backups
+drwxr-xr-x  4 nupur_shree nupur_shree  4096 Nov 19 07:08 cse103_lab
+-rwxr-xr-x  1 nupur_shree nupur_shree 28863 Dec  3 16:04 my_resume_v1.pdf
+-rwxr-xr-x  1 nupur_shree nupur_shree   478 Nov  5 17:35 script2_loops.sh
+-rwxr-xr-x  1 nupur_shree nupur_shree   507 Nov  5 18:03 script3_function.sh
+-rw-r--r--  1 nupur_shree nupur_shree   104 Nov  5 20:00 students.txt
+
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.4  24244 15580 ?        Ss   15:00   0:03 /sbin/init
+root           2  0.0  0.0   3820  2520 hvc0     Sl+  15:00   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   15:00   0:00 init-watcher
+root           8  0.0  0.0   3868  2472 hvc0     Sl+  15:00   0:01 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          54  0.0  0.4  50676 17928 ?        S<s  15:00   0:01 /usr/lib/systemd/systemd-journald
+systemd+      86  0.0  0.3  22416 14556 ?        Ss   15:00   0:00 /usr/lib/systemd/systemd-resolved
+root          93  0.0  0.3  34732 12020 ?        Ss   15:00   0:07 /usr/lib/systemd/systemd-udevd
+root         116  0.0  0.0   2888  2012 ?        Ss   15:00   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         117  0.0  0.0   4472  3208 ?        Ss   15:00   0:00 /usr/sbin/cron -f -P
