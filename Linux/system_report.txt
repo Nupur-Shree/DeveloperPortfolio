@@ -1,0 +1,25 @@
+======================================================
+ SYSTEM HEALTH REPORT - 2026-12-05
+======================================================
+
+[CPU INFO]
+11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+
+[MEMORY USAGE]
+ Used: 426Mi / Total: 3.7Gi (Free: 3.1Gi)
+
+[DISK USAGE]
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.7G  955G   1% /
+C:\             200G  127G   74G  64% /mnt/c
+D:\             275G  185M  274G   1% /mnt/d
+[TOP 5 PROCESSES BY CPU]
+ wsl-pro-service        PID:1096   CPU:0.4   MEM:0.3
+ systemd                PID:1      CPU:0.0   MEM:0.3
+ systemd-udevd          PID:93     CPU:0.0   MEM:0.3
+ networkd-dispat        PID:140    CPU:0.0   MEM:0.7
+ Relay(339)             PID:335    CPU:0.0   MEM:0.0
+
+[UPTIME]
+ 15:21:34 up 32 min,  1 user,  load average: 0.06, 0.06, 0.06
+======================================================
