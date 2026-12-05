@@ -1,0 +1,28 @@
+==================================
+       SYSTEM INFORMATION
+==================================
+
+Operating System:
+Ubuntu 26.04.1 LTS
+
+Kernel:
+6.18.58.1-microsoft-standard-WSL2
+
+CPU:
+Model name:                              11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       430Mi       3.2Gi       4.1Mi       176Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.7G  955G   1% /
+
+System Uptime:
+up 2 hours, 27 minutes
+
+==================================
+       REPORT COMPLETED
+==================================
