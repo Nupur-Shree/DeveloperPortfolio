@@ -70,6 +70,19 @@ Track my completed coursework and ongoing projects:
 
 | Repository | Description |
 |---|---|
-| [Developer Portfolio](https://github.com/Nupur-Shree/Developer-Portfolio) | My personal portfolio and resume |
+| [Developer Portfolio](https://github.com/Nupur-Shree/DeveloperPortfolio) | My personal portfolio and resume |
 | [CSE103 Lab 3](https://github.com/Nupur-Shree/CSE103-lab-LAB3) | Git, GitHub, Linux, and REST API lab work |
 </escape>
+
+## CSE103 Capstone Assignment Sections
+
+| Question | Section | Description |
+|---|---|---|
+| Q1 | [Linux](Linux/) | Linux commands and system documentation |
+| Q2 | [ShellScripts](ShellScripts/) | Bash scripting and automation |
+| Q3 | [API](API/) | Git, GitHub, REST API and JSON interaction |
+| Q4 | [Portfolio](Portfolio/) | Technical resume, career roadmap and professional profiles |
+
+## Capstone Repository
+
+[View DeveloperPortfolio on GitHub](https://github.com/Nupur-Shree/DeveloperPortfolio)

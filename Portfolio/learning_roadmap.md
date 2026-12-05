@@ -42,6 +42,7 @@
 - Git and GitHub
 - Mathematical foundations for AI/ML
 - Problem-solving and logical thinking
+- Web development fundamentals: HTML, CSS and JavaScript
 
 **Projects**
 - CSE103 Lab Portfolio
@@ -78,15 +79,15 @@
 - Arrays, linked lists, stacks and queues
 - Recursion and basic searching and sorting
 - Introduction to SQL and databases
+- Web development fundamentals: HTML, CSS and JavaScript
 
 **Projects**
 - DSA Implementation Repository
 - Implement at least five data structures from scratch.
 - Create a small Python application using OOP.
 
-**Certification Targets**
-- NPTEL programming or Python course, if offered.
-- Relevant beginner programming certifications.
+**Certification Target**
+- Complete an NPTEL programming or Python certification by the end of Semester 2, subject to course availability.
 
 **Platforms**
 - LeetCode Easy — target 50 problems cumulatively.
